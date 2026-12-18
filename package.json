@@ -1,0 +1,46 @@
+{
+  "name": "dsh-tavern-mcp",
+  "version": "0.4.0",
+  "type": "module",
+  "description": "MCP stdio server for DSH Tavern: guarded library, card lifecycle/script, preset, transfer, diagnostics and observation through the running host RPC",
+  "license": "MIT",
+  "author": "BaiLuNuanKong",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "dsh-tavern-mcp": "./index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BaiLuNuanKong/dsh-tavern-mcp.git"
+  },
+  "homepage": "https://github.com/BaiLuNuanKong/dsh-tavern-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/BaiLuNuanKong/dsh-tavern-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dsh-tavern",
+    "ai-agents"
+  ],
+  "files": [
+    "index.js",
+    "probe.mjs",
+    "lib",
+    "tools",
+    "TOOLS.md",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test \"test/*.test.mjs\"",
+    "probe": "node probe.mjs",
+    "docs:check": "node scripts/generate-tools-doc.mjs --check",
+    "docs:write": "node scripts/generate-tools-doc.mjs --write"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
